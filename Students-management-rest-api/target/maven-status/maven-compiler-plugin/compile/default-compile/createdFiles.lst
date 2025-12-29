@@ -1,0 +1,4 @@
+com\example\studentsrestapi\App.class
+model\Student.class
+com\example\studentsrestapi\controller\Studentcontroller.class
+com\example\studentsrestapi\service\StudentService.class
